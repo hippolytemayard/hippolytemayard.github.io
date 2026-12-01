@@ -56,7 +56,7 @@ ninja.data = [{
               window.location.href = "/code/teeth-3d-mesh-segmentation/";
             },},{id: "projects-awesome-dental-ai",
           title: 'awesome-dental-ai',
-          description: "Structured list of AI research in dental and maxillofacial imaging — papers by venue and edition, open datasets with their licences, models and challenges.",
+          description: "Structured list of AI research in dental and maxillofacial imaging — papers by imaging modality and task, open datasets with their licences, models and challenges.",
           section: "Projects",handler: () => {
               window.location.href = "/code/awesome-dental-ai/";
             },},{id: "projects-certainty-pooling-mil",
