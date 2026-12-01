@@ -54,6 +54,11 @@ ninja.data = [{
           description: "MeshSegNet for automated tooth labelling on raw intra-oral 3D scans — 3DTeethSeg22 challenge (MICCAI 2022).",
           section: "Projects",handler: () => {
               window.location.href = "/code/teeth-3d-mesh-segmentation/";
+            },},{id: "projects-awesome-dental-ai",
+          title: 'awesome-dental-ai',
+          description: "Structured list of AI research in dental and maxillofacial imaging — papers by venue and edition, open datasets with their licences, models and challenges.",
+          section: "Projects",handler: () => {
+              window.location.href = "/code/awesome-dental-ai/";
             },},{id: "projects-certainty-pooling-mil",
           title: 'certainty-pooling-mil',
           description: "PyTorch implementation of Certainty Pooling (Gildenblat et al., 2020) for weakly supervised classification of histopathology slides — one label per slide, no label per tile.",
